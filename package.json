@@ -1,0 +1,14 @@
+{
+  "name": "netflix-kids-hebrew",
+  "version": "1.0.0",
+  "description": "Filter and sort Hebrew-dubbed kids content on Netflix",
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "watch": "node esbuild.config.mjs --watch"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.254",
+    "esbuild": "^0.19.11",
+    "typescript": "^5.3.3"
+  }
+}

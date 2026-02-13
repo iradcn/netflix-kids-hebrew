@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <h1>Netflix - תוכן בעברית לילדים</h1>
+
+    <div id="error" class="error hidden"></div>
+    <div id="loading" class="loading">טוען...</div>
+
+    <div id="controls" class="controls hidden">
+      <label>
+        <input type="checkbox" id="movies-only"> סרטים בלבד
+      </label>
+      <label>
+        אורך מינימלי (דקות):
+        <input type="number" id="min-length" value="0" min="0" step="5">
+      </label>
+      <label>
+        דירוג מקסימלי:
+        <select id="max-maturity">
+          <option value="35">כל הגילים</option>
+          <option value="70">7+</option>
+          <option value="100" selected>10+</option>
+          <option value="999">הכל</option>
+        </select>
+      </label>
+      <label>
+        מיון:
+        <select id="sort-by">
+          <option value="title">שם</option>
+          <option value="runtime">אורך</option>
+          <option value="releaseYear">שנה</option>
+        </select>
+      </label>
+      <label>
+        סדר:
+        <select id="sort-order">
+          <option value="asc">עולה</option>
+          <option value="desc">יורד</option>
+        </select>
+      </label>
+      <span id="count"></span>
+    </div>
+
+    <table id="results" class="hidden">
+      <thead>
+        <tr>
+          <th>שם</th>
+          <th>סוג</th>
+          <th>אורך / עונות</th>
+          <th>שנה</th>
+          <th>דירוג</th>
+        </tr>
+      </thead>
+      <tbody id="results-body"></tbody>
+    </table>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
